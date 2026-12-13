@@ -6,6 +6,8 @@
 初回はルートで `git submodule update --init --recursive` を実行する。
 変更は子でコミットして push し、親で `git add reaper/petit-fours` して参照を更新する。
 `reaper/Effects` と `reaper/Examples` は旧パスを維持するリンク。
+`reaper/Scripts/live` は [Petit Fours Actions](petit-fours/Actions/README.md) の互換リンク。
+[REAPER 本体テーマ](petit-fours/Themes/README.md) は各 Mac で生成して導入する。
 
 ## Mac での初回設定
 
