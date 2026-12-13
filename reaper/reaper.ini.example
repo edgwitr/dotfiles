@@ -1,0 +1,13 @@
+[midiedit]
+lastkeysnap=0
+quantfilt=0
+quantlensize=-1.00000000
+quantmax=100
+quantmin=0
+quantmode=1
+quantpossize=-1.00000000
+quantstrength=100
+quantswingstrength=0.500000
+[reaper]
+nudgeamt=1.000000
+renderclosewhendone=4

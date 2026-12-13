@@ -1,1 +1,6 @@
 result
+
+# Local project history and audio device settings
+/reaper/reaper.ini
+/reaper/reaper.ini.*
+!/reaper/reaper.ini.example

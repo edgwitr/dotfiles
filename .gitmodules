@@ -1,0 +1,3 @@
+[submodule "reaper/petit-fours"]
+	path = reaper/petit-fours
+	url = ../petit-fours.git

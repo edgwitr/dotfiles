@@ -1,0 +1,4 @@
+// @description Display the number of selected tracks and media items
+sprintf(#summary, "Tracks: %d\nMedia items: %d",
+        CountSelectedTracks(0), CountSelectedMediaItems(0));
+ShowMessageBox(#summary, "Selection", 0);
